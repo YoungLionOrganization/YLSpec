@@ -1,5 +1,13 @@
 # YLSpec · roadmap
 
+## Proposed delivery order
+
+Use the linked checks to identify gaps first. If the current implementation already passes, record the evidence and skip the change. These proposals carry no release commitment.
+
+1. Version accepted and rejected document vectors with the normative text. [Checks 1.1 and 1.2](ARCHITECTURE.md#L15-L27)
+2. Close C ownership gaps under failure injection. [Checks 2.1 and 2.2](ARCHITECTURE.md#L29-L41)
+3. Align CLI and bindings with the approved grammar and migration notes. [Checks 3.1 and 3.2](ARCHITECTURE.md#L43-L55)
+
 ## Verification plan
 
 Baseline `03844f1aad`. Read the [architecture preamble](ARCHITECTURE.md#system-boundary) and [agent rules](AGENTS.md). These proposed checks track evidence separately from feature delivery. Existing release plans and policies retain their priority.
